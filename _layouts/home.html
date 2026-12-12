@@ -8,13 +8,27 @@ layout: default
 <section class="hero">
   <div class="hero-pattern" aria-hidden="true"></div>
   <div class="container hero-inner">
-    <div class="hero-badge">{{ ui.home.hero_badge }}</div>
-    <h1 class="hero-title">{{ ui.home.hero_title }}</h1>
-    <p class="hero-lead">{{ ui.home.hero_subtitle }}</p>
-    <div class="hero-actions">
-      <a class="btn btn-primary" href="{% if lang == 'en' %}/en/projects/{% else %}/projects/{% endif %}">{{ ui.home.hero_btn_projects }}</a>
-      <a class="btn btn-ghost" href="{% if lang == 'en' %}/en/join/{% else %}/join/{% endif %}">{{ ui.home.hero_btn_join }}</a>
+    <div class="hero-copy">
+      <div class="hero-badge">{{ ui.home.hero_badge }}</div>
+      <h1 class="hero-title">{{ ui.home.hero_title }}</h1>
+      <p class="hero-lead">{{ ui.home.hero_subtitle }}</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="{% if lang == 'en' %}/en/projects/{% else %}/projects/{% endif %}">{{ ui.home.hero_btn_projects }}</a>
+        <a class="btn btn-ghost" href="{% if lang == 'en' %}/en/join/{% else %}/join/{% endif %}">{{ ui.home.hero_btn_join }}</a>
+      </div>
     </div>
+    <figure class="hero-figure">
+      <a class="hero-figure-image" href="https://www.nature.com/articles/s41467-023-37492-y/figures/1" target="_blank" rel="noopener">
+        <img src="{{ '/assets/images/research/substrate-tandem-fig1a.webp' | relative_url }}"
+             alt="{{ ui.home.hero_figure_alt }}" width="499" height="515"
+             fetchpriority="high">
+      </a>
+      <figcaption>
+        <strong>{{ ui.home.hero_figure_title }}</strong>
+        <a href="https://www.nature.com/articles/s41467-023-37492-y/figures/1" target="_blank" rel="noopener">{{ ui.home.hero_figure_source }}</a>
+        <span aria-hidden="true"> · </span><a class="figure-license" href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>
+      </figcaption>
+    </figure>
   </div>
 </section>
 
@@ -30,9 +44,15 @@ layout: default
     <div class="highlights-grid">
       {% for work in site.data.highlights %}
       {% assign paper = site.data.publications | where: 'id', work.paper | first %}
-      <article class="highlight">
+      <article class="highlight{% if work.metric %} highlight-featured{% endif %}">
         <a class="highlight-source" href="{{ paper.url }}" target="_blank" rel="noopener">{{ work.journal }} · {{ paper.year }} <span aria-hidden="true">↗</span></a>
         <h3>{% if lang == 'en' %}{{ work.title_en }}{% else %}{{ work.title_zh }}{% endif %}</h3>
+        {% if work.metric %}
+        <p class="highlight-metric">
+          <strong>{{ work.metric }}</strong>
+          <span>{% if lang == 'en' %}{{ work.metric_en }}{% else %}{{ work.metric_zh }}{% endif %}</span>
+        </p>
+        {% endif %}
         <p>{% if lang == 'en' %}{{ work.desc_en }}{% else %}{{ work.desc_zh }}{% endif %}</p>
         <a class="highlight-project" href="{{ prefix }}/projects/#{{ work.project }}">{{ ui.home.btn_research_topic }} →</a>
       </article>

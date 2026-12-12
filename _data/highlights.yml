@@ -1,3 +1,14 @@
+- project: tandem-photovoltaics
+  paper: p2024-6
+  journal: Nature
+  metric: "28.2%"
+  metric_zh: 认证光电转换效率 · 1.05 cm² 器件
+  metric_en: Certified power conversion efficiency · 1.05 cm² cell
+  title_zh: 二维插层改善全钙钛矿叠层接触
+  title_en: A 2D interlayer for all-perovskite tandems
+  desc_zh: 第一性原理计算解析二维钙钛矿插层如何改善电子传输界面的均匀性。
+  desc_en: First-principles calculations explained how a tailored 2D interlayer makes the electron-transport interface more uniform.
+
 - project: perovskite-interfaces
   paper: p2023-6
   journal: Science
@@ -5,14 +16,6 @@
   title_en: Molecular passivation at buried interfaces
   desc_zh: 理论计算结合实验，阐明双亲性小分子空穴传输材料如何在反式钙钛矿电池中钝化埋底界面缺陷并改善电荷提取。
   desc_en: Calculations and experiments showed how an amphiphilic hole-transport molecule passivates buried-interface defects and improves charge extraction in inverted perovskite solar cells.
-
-- project: tandem-photovoltaics
-  paper: p2024-6
-  journal: Nature
-  title_zh: 二维插层改善全钙钛矿叠层接触
-  title_en: A 2D interlayer for all-perovskite tandems
-  desc_zh: 第一性原理计算解析二维钙钛矿插层如何改善电子传输界面的均匀性。合作器件在 1.05 cm² 面积下获得 28.2% 认证效率。
-  desc_en: First-principles calculations explained how a tailored 2D interlayer makes the electron-transport interface more uniform. The collaborative tandem device achieved 28.2% certified efficiency at 1.05 cm².
 
 - project: semiconductor-screening
   paper: p2026-2

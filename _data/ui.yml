@@ -5,9 +5,12 @@ zh:
   home:
     hero_badge: "吉林大学 · 张立军团队下属研究小组"
     hero_title: "ADIWANG Team"
-    hero_subtitle: "我们用第一性原理计算和机器学习研究钙钛矿器件界面，并筛选新的光电半导体材料。"
+    hero_subtitle: "用第一性原理计算和机器学习研究钙钛矿器件界面，筛选新型光电半导体。"
     hero_btn_projects: "了解研究方向"
     hero_btn_join: "加入我们"
+    hero_figure_alt: 从上至下为透明导电层、宽带隙前子电池、复合连接层、窄带隙后子电池和衬底。
+    hero_figure_title: 衬底型全钙钛矿叠层电池结构
+    hero_figure_source: Wang 等，Nat. Commun.（2023），图 1a 局部
     section_directions_title: "主要研究方向"
     section_directions_desc: "围绕计算材料学与人工智能的交叉领域，开展以下核心研究："
     section_highlights_title: "代表成果"
@@ -63,6 +66,9 @@ en:
     hero_subtitle: "We use first-principles calculations and machine learning to understand perovskite device interfaces and screen new optoelectronic semiconductors."
     hero_btn_projects: "Explore Research"
     hero_btn_join: "Join Us"
+    hero_figure_alt: Device stack showing the transparent conductive oxide, wide-bandgap front subcell, recombination junction, narrow-bandgap back subcell and substrate.
+    hero_figure_title: Substrate-configured all-perovskite tandem cell
+    hero_figure_source: Wang et al., Nature Communications (2023), cropped from Fig. 1a
     section_directions_title: "Research Directions"
     section_directions_desc: "At the intersection of computational materials science and artificial intelligence, we focus on:"
     section_highlights_title: "Selected Research"

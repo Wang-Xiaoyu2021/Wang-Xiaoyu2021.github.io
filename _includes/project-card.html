@@ -1,22 +1,32 @@
 {% assign project = include.project %}
 {% assign card_lang = include.lang %}
-<article class="project-card">
-  <div class="project-card-top">
-    <div class="project-icon">{% include icon.html name=project.icon %}</div>
-    <span class="project-status">{% if card_lang == 'en' %}{{ project.status_en }}{% else %}{{ project.status_zh }}{% endif %}</span>
-  </div>
+{% assign copy = site.data.ui[card_lang].projects %}
+{% assign prefix = '' %}
+{% if card_lang == 'en' %}{% assign prefix = '/en' %}{% endif %}
+<article class="project-card" id="{{ project.key }}">
   <h3 class="project-title">{% if card_lang == 'en' %}{{ project.title_en }}{% else %}{{ project.title_zh }}{% endif %}</h3>
   <p class="project-desc">{% if card_lang == 'en' %}{{ project.desc_en }}{% else %}{{ project.desc_zh }}{% endif %}</p>
-  <div class="project-tags">
-    {% if card_lang == 'en' %}{% assign tags = project.tags_en %}{% else %}{% assign tags = project.tags %}{% endif %}
-    {% for tag in tags %}<span class="tag">{{ tag }}</span>{% endfor %}
+  <div class="project-papers">
+    <h4 class="project-papers-title">{{ copy.papers }}</h4>
+    {% assign featured = project.papers | slice: 0, 2 %}
+    {% include paper-links.html papers=featured %}
+    {% if project.papers.size > 2 %}
+    {% assign extra = project.papers | slice: 2, project.papers.size %}
+    <details class="project-more">
+      <summary>{{ copy.more_papers }} ({{ extra.size }})</summary>
+      {% include paper-links.html papers=extra %}
+    </details>
+    {% endif %}
   </div>
-  {% if project.resource_url %}
-  <div class="member-links project-resource">
-    <a class="member-link" href="{{ project.resource_url }}" target="_blank" rel="noopener">
-      {% include icon.html name='link' %}{% if card_lang == 'en' %}{{ project.resource_en }}{% else %}{{ project.resource_zh }}{% endif %}
-    </a>
+  <div class="project-team">
+    <span>{{ copy.members }}</span>
+    {% for member_id in project.members %}
+    {% assign member = site.data.members | where: 'id', member_id | first %}
+    {% if member.profile %}
+    <a href="{{ prefix }}{{ member.profile }}">{% if card_lang == 'en' %}{{ member.name_en }}{% else %}{{ member.name }}{% endif %}</a>
+    {% elsif member %}
+    <a href="{{ prefix }}/members/#{{ member.id }}">{% if card_lang == 'en' %}{{ member.name_en }}{% else %}{{ member.name }}{% endif %}</a>
+    {% endif %}
+    {% endfor %}
   </div>
-  {% endif %}
-  {% include project-papers.html papers=project.papers lang=card_lang %}
 </article>

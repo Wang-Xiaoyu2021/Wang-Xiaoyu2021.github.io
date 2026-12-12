@@ -18,6 +18,29 @@ layout: default
   </div>
 </section>
 
+<!-- ============ Selected Research ============ -->
+<section class="section highlights-section" id="selected-research" aria-labelledby="highlights-heading">
+  <div class="container">
+    {% assign prefix = '' %}
+    {% if lang == 'en' %}{% assign prefix = '/en' %}{% endif %}
+    <div class="section-head section-head-row">
+      <h2 class="section-title" id="highlights-heading">{{ ui.home.section_highlights_title }}</h2>
+      <a class="section-more" href="{{ prefix }}/publications/">{{ ui.home.btn_all_papers }} →</a>
+    </div>
+    <div class="highlights-grid">
+      {% for work in site.data.highlights %}
+      {% assign paper = site.data.publications | where: 'id', work.paper | first %}
+      <article class="highlight">
+        <a class="highlight-source" href="{{ paper.url }}" target="_blank" rel="noopener">{{ work.journal }} · {{ paper.year }} <span aria-hidden="true">↗</span></a>
+        <h3>{% if lang == 'en' %}{{ work.title_en }}{% else %}{{ work.title_zh }}{% endif %}</h3>
+        <p>{% if lang == 'en' %}{{ work.desc_en }}{% else %}{{ work.desc_zh }}{% endif %}</p>
+        <a class="highlight-project" href="{{ prefix }}/projects/#{{ work.project }}">{{ ui.home.btn_research_topic }} →</a>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
 <!-- ============ Research Directions ============ -->
 <section class="section section-alt">
   <div class="container">
@@ -39,23 +62,8 @@ layout: default
   </div>
 </section>
 
-<!-- ============ Featured Projects ============ -->
-<section class="section">
-  <div class="container">
-    <div class="section-head">
-      <h2 class="section-title">{{ ui.home.section_featured_title }}</h2>
-      <a class="section-more" href="{% if lang == 'en' %}/en/projects/{% else %}/projects/{% endif %}">{{ ui.home.btn_view_all }} →</a>
-    </div>
-    <div class="project-grid">
-      {% for p in site.data.projects limit: 4 %}
-      {% include project-card.html project=p lang=lang %}
-      {% endfor %}
-    </div>
-  </div>
-</section>
-
 <!-- ============ Team Overview ============ -->
-<section class="section section-alt">
+<section class="section">
   <div class="container">
     <div class="section-head">
       <h2 class="section-title">{{ ui.home.section_team_title }}</h2>
@@ -79,7 +87,7 @@ layout: default
 </section>
 
 <!-- ============ News ============ -->
-<section class="section">
+<section class="section section-alt">
   <div class="container">
     <div class="section-head">
       <h2 class="section-title">{{ ui.home.section_news_title }}</h2>

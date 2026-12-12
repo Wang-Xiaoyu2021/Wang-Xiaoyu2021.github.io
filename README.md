@@ -17,7 +17,9 @@
 │   ├── ui.yml           # 界面文案（中/英）
 │   ├── nav.yml          # 导航菜单
 │   ├── directions.yml   # 研究方向
-│   ├── projects.yml     # 研究项目
+│   ├── projects.yml     # 研究方向
+│   ├── highlights.yml   # 首页代表成果
+│   ├── software.yml     # 软件与平台
 │   ├── members.yml      # 团队成员
 │   ├── publications.yml # 发表论文
 │   └── news.yml         # 新闻动态
@@ -38,7 +40,9 @@
 | --- | --- |
 | 团队信息 | `_data/members.yml` |
 | 论文列表 | `_data/publications.yml` |
-| 研究项目 | `_data/projects.yml` |
+| 研究方向 | `_data/projects.yml` |
+| 首页代表成果 | `_data/highlights.yml` |
+| 软件与平台 | `_data/software.yml` |
 | 新闻动态 | `_data/news.yml` |
 | 研究方向 | `_data/directions.yml` |
 | 导航菜单 | `_data/nav.yml` |

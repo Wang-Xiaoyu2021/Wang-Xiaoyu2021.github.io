@@ -1,0 +1,49 @@
+{% assign lang = page.lang | default: site.default_lang %}
+{% assign copy = site.data.ui[lang].projects %}
+<section class="page-hero research-hero">
+  <div class="container">
+    <h1>{{ copy.title }}</h1>
+    <p>{{ copy.subtitle }}</p>
+    <nav class="hero-actions" aria-label="{{ copy.title }}">
+      <a class="btn btn-primary" href="#research">{{ copy.research }}</a>
+      <a class="btn btn-ghost" href="#software">{{ copy.software }}</a>
+    </nav>
+  </div>
+</section>
+
+<section class="section research-section" id="research" aria-labelledby="research-heading">
+  <div class="container">
+    <div class="section-head">
+      <h2 class="section-title" id="research-heading">{{ copy.research }}</h2>
+    </div>
+    <div class="project-grid">
+      {% for project in site.data.projects %}
+      {% include project-card.html project=project lang=lang %}
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt research-section" id="software" aria-labelledby="software-heading">
+  <div class="container">
+    <div class="section-head">
+      <h2 class="section-title" id="software-heading">{{ copy.software }}</h2>
+    </div>
+    <div class="project-grid">
+      {% for tool in site.data.software %}
+      <article class="software-card" id="{{ tool.key }}">
+        <div class="project-icon" aria-hidden="true">{% include icon.html name=tool.icon %}</div>
+        <div class="software-body">
+          <h3>{{ tool.name }}</h3>
+          <p class="software-purpose">{% if lang == 'en' %}{{ tool.title_en }}{% else %}{{ tool.title_zh }}{% endif %}</p>
+          <p class="project-desc">{% if lang == 'en' %}{{ tool.desc_en }}{% else %}{{ tool.desc_zh }}{% endif %}</p>
+          <a class="btn software-action" href="{{ tool.resource_url }}" target="_blank" rel="noopener">
+            {% if lang == 'en' %}{{ tool.resource_en }}{% else %}{{ tool.resource_zh }}{% endif %} <span aria-hidden="true">↗</span>
+          </a>
+          {% include project-papers.html papers=tool.papers lang=lang %}
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>

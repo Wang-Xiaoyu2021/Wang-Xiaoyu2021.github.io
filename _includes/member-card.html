@@ -2,7 +2,7 @@
 {% assign m = include.member %}
 {% assign lang = include.lang | default: site.default_lang %}
 {% assign ui = site.data.ui[lang] %}
-<div class="member-card">
+<div class="member-card"{% if m.id %} id="{{ m.id }}"{% endif %}>
   <div class="member-photo-wrap">
     <img class="member-photo" src="{{ m.photo | relative_url }}" alt="{% if lang == 'en' %}{{ m.name_en }}{% else %}{{ m.name }}{% endif %}">
   </div>

@@ -3,6 +3,7 @@
 # photo 为成员照片路径（真实照片放入 assets/images/members/）；
 # email / homepage / scholar / interests 可省略，省略则不显示对应栏目
 - name: 王啸宇
+  id: wang
   name_en: Xiaoyu Wang
   role: leader
   role_zh: 小组组长 / Group Leader
@@ -17,6 +18,7 @@
   status: current
 
 - name: 周岩松
+  id: zhou
   name_en: Yansong Zhou
   role: phd
   role_zh: 博士研究生

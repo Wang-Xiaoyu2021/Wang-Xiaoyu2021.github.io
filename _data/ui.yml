@@ -4,13 +4,15 @@ zh:
   alt_lang_name: English
   home:
     hero_badge: "吉林大学 · 张立军团队下属研究小组"
-    hero_title: "ADIWANG Team · 人工智能辅助设计与创新小组"
-    hero_subtitle: "ADIWANG Team 隶属于吉林大学张立军教授团队，聚焦第一性原理计算、光电半导体材料设计与材料信息学，以人工智能辅助手段驱动功能材料的设计与创新。"
+    hero_title: "ADIWANG Team"
+    hero_subtitle: "我们用第一性原理计算和机器学习研究钙钛矿器件界面，并筛选新的光电半导体材料。"
     hero_btn_projects: "了解研究方向"
     hero_btn_join: "加入我们"
     section_directions_title: "主要研究方向"
     section_directions_desc: "围绕计算材料学与人工智能的交叉领域，开展以下核心研究："
-    section_featured_title: "代表性项目"
+    section_highlights_title: "代表成果"
+    btn_research_topic: "研究方向"
+    btn_all_papers: "全部论文"
     section_team_title: "团队概况"
     section_team_desc: "一支聚焦光电材料与计算设计、充满活力的研究小组。"
     btn_view_all: "查看全部"
@@ -29,6 +31,14 @@ zh:
     group_alumni: 往届成员
     btn_email: 邮件联系
     btn_homepage: 个人主页
+  projects:
+    title: 研究项目
+    subtitle: 从钙钛矿器件界面与半导体筛选，到材料信息学和光伏模拟工具。
+    research: 研究方向
+    software: 软件与平台
+    members: 相关成员
+    papers: 代表论文
+    more_papers: 更多相关论文
   publications:
     title: 发表论文
     subtitle: 小组成员参与发表的研究成果
@@ -49,13 +59,15 @@ en:
   alt_lang_name: 中文
   home:
     hero_badge: "A subgroup of Prof. Lijun Zhang's group, Jilin University"
-    hero_title: "ADIWANG Team · AI-assisted Design & Innovation"
-    hero_subtitle: "ADIWANG Team is a research subgroup affiliated with Prof. Lijun Zhang's group at Jilin University, focusing on first-principles calculations, optoelectronic semiconductor materials design and materials informatics, driven by AI-assisted approaches."
+    hero_title: "ADIWANG Team"
+    hero_subtitle: "We use first-principles calculations and machine learning to understand perovskite device interfaces and screen new optoelectronic semiconductors."
     hero_btn_projects: "Explore Research"
     hero_btn_join: "Join Us"
     section_directions_title: "Research Directions"
     section_directions_desc: "At the intersection of computational materials science and artificial intelligence, we focus on:"
-    section_featured_title: "Featured Projects"
+    section_highlights_title: "Selected Research"
+    btn_research_topic: "Research topic"
+    btn_all_papers: "All Publications"
     section_team_title: "Our Team"
     section_team_desc: "A dynamic group dedicated to optoelectronic materials and computational design."
     btn_view_all: "View All"
@@ -74,6 +86,14 @@ en:
     group_alumni: "Alumni"
     btn_email: "Email"
     btn_homepage: "Website"
+  projects:
+    title: Research Projects
+    subtitle: From perovskite device interfaces and semiconductor screening to materials informatics and photovoltaic simulation tools.
+    research: Research Topics
+    software: Software & Platforms
+    members: Team members
+    papers: Selected papers
+    more_papers: More publications
   publications:
     title: "Publications"
     subtitle: "Research publications co-authored by group members"

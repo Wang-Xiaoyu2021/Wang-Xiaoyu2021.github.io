@@ -1,0 +1,23 @@
+- key: jamip
+  name: JAMIP
+  title_zh: 材料信息学软件包
+  title_en: Materials informatics toolkit
+  desc_zh: 吉林大学张立军教授团队开发的材料信息学软件包，将批量生成材料结构、高通量计算、数据管理和机器学习筛选纳入同一工作流。
+  desc_en: Developed by Prof. Lijun Zhang’s group at Jilin University, JAMIP brings structure generation, high-throughput calculations, data management and machine-learning screening into one workflow.
+  icon: cpu
+  resource_url: https://kzhoujlu.github.io/jamip-sphinx/zh.html
+  resource_zh: 查看 JAMIP 文档
+  resource_en: JAMIP documentation
+  papers: [p2021-6, p2022-2]
+
+- key: solardesign
+  name: SolarDesign
+  title_zh: 光伏器件仿真与设计平台
+  title_en: Photovoltaic device simulation and design platform
+  desc_zh: 与合作者开发的在线光伏仿真工具，支持晶硅、有机、钙钛矿和叠层电池，提供光电热耦合模拟、器件参数扫描和电路模型。
+  desc_en: A collaborative online tool for silicon, organic, perovskite and tandem solar cells. It supports coupled optical, electrical and thermal modeling, parameter sweeps and compact circuit models.
+  icon: battery
+  resource_url: https://solardesign.cn/
+  resource_zh: 打开 SolarDesign
+  resource_en: Open SolarDesign
+  papers: [p2025-2]

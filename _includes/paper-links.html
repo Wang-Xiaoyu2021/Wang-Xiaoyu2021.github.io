@@ -1,0 +1,14 @@
+<ul class="project-papers-list">
+  {% for pid in include.papers %}
+  {% assign pub = site.data.publications | where: 'id', pid | first %}
+  {% if pub %}
+  {% assign year = pub.year | append: '' %}
+  <li>
+    <a href="{{ pub.url }}" target="_blank" rel="noopener">
+      <span class="project-paper-title">{{ pub.title }}</span>
+      <span class="project-paper-meta">{{ pub.venue }}{% unless pub.venue contains year %} · {{ pub.year }}{% endunless %}</span>
+    </a>
+  </li>
+  {% endif %}
+  {% endfor %}
+</ul>

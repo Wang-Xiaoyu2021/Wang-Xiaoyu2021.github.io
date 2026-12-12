@@ -31,7 +31,7 @@ zh:
     btn_homepage: 个人主页
   publications:
     title: 发表论文
-    subtitle: 论文列表（数据来源：Google Scholar）
+    subtitle: 小组成员参与发表的研究成果
     all_years: 全部年份
     btn_view: 论文链接
     citations: 引用
@@ -76,7 +76,7 @@ en:
     btn_homepage: "Website"
   publications:
     title: "Publications"
-    subtitle: "Publication list (source: Google Scholar)"
+    subtitle: "Research publications co-authored by group members"
     all_years: "All Years"
     btn_view: "Paper"
     citations: "Citations"

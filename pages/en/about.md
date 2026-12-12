@@ -19,19 +19,19 @@ permalink: /en/about/
 
     <div class="stats-row">
       <div class="stat-card">
-        <div class="stat-num"><span>23</span></div>
-        <div class="stat-label">Publications</div>
+        <div class="stat-num"><span>{{ site.data.publications | size }}</span></div>
+        <div class="stat-label">Listed Publications</div>
       </div>
       <div class="stat-card">
-        <div class="stat-num"><span>2574</span>+</div>
-        <div class="stat-label">Total Citations</div>
+        <div class="stat-num"><span>2871</span></div>
+        <div class="stat-label" title="Google Scholar · 2026-12-12">Total Citations</div>
       </div>
       <div class="stat-card">
         <div class="stat-num"><span>14</span></div>
-        <div class="stat-label">h-index</div>
+        <div class="stat-label" title="Google Scholar · 2026-12-12">h-index</div>
       </div>
       <div class="stat-card">
-        <div class="stat-num"><span>6</span></div>
+        <div class="stat-num"><span>7</span></div>
         <div class="stat-label">Nature Family &amp; Science</div>
       </div>
     </div>

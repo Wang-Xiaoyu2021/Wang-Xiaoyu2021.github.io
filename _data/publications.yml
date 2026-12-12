@@ -1,19 +1,53 @@
-# 发表论文数据（数据来源：Google Scholar, user=c3w343cAAAAJ）
-# citations 为引用次数（可省略）；url 为 Google Scholar 论文链接
+# 发表论文数据（期刊官网与 Google Scholar）
+# citations 为可选的引用次数。
+- id: p2026-5
+  title: "Dual Charge Extraction Pathways at Perovskite/Organic Hetero-Contacts for Optoelectronics"
+  authors: "S Xiong, Y Zhou, H Li, D Li, B Li, F Wang, M Cheng, X Liu, F Gao, W Liu, Z Sun, J Chu, M Fahlman, L Zhang, Q Bao"
+  venue: "Advanced Materials, e75888"
+  year: 2026
+  type: journal
+  doi: "10.1002/adma.75888"
+  url: "https://doi.org/10.1002/adma.75888"
+- id: p2026-4
+  title: "A high-polarity molecular-anchor design for stable high-mobility perovskite transistors"
+  authors: "X Wang, X Wang, M Li, K Zhou, X Wang, S Luo, X Wang, H Wang, L Zhang"
+  venue: "Nature Electronics"
+  year: 2026
+  type: journal
+  doi: "10.1038/s41928-026-01732-y"
+  url: "https://doi.org/10.1038/s41928-026-01732-y"
+- id: p2026-6
+  title: "Suppressing Halide Defect Formation Through Fluorinated Piperidine Surface Termination Toward Efficient and Stable Perovskite/Silicon Tandem Photovoltaics"
+  authors: "J Guo, Z Zhang, Z Jia, F Liu, M Feng, W Zhan, Z Wang, X Wang, M Ren, J Su, Y Zou, Y Wang, Y Chen, Y Miao, W Chen, Y Li, B Li, Y Wang, Z Li, Y Zhao"
+  venue: "Advanced Materials 38 (61), e74998"
+  year: 2026
+  type: journal
+  doi: "10.1002/adma.74998"
+  url: "https://doi.org/10.1002/adma.74998"
+- id: p2026-3
+  title: "Aromatic Heterocycle Ligands for Perovskite Photovoltaics: Balancing Defect Passivation and Heterostructure Formation"
+  authors: "Y Huang, M Li, Q Cai, Z Zhang, Q Weng, X Tang, B Wang, F Wang, T Liu, J Zhang, Y Guo, X Zhou, X Wang, X Wang, Y Wang, M Long, S K So, S-W Tsang, H Hu, G Xing, L Zhang, T Wu"
+  venue: "Advanced Materials 38 (60), e74912"
+  year: 2026
+  type: journal
+  doi: "10.1002/adma.74912"
+  url: "https://doi.org/10.1002/adma.74912"
 - id: p2026-1
   title: "Modulating p–n transition of two-dimensional perovskites for efficient and stable perovskite/Si tandem photovoltaics"
   authors: "J Guo, Z Zhang, Z Jia, F Liu, M Feng, W Zhan, H Wang, X Wang, Y Chang, ..."
-  venue: "Nature Photonics, 1-8"
+  venue: "Nature Photonics 20, 1224–1231"
   year: 2026
   type: journal
-  url: "https://scholar.google.com.hk/citations?view_op=view_citation&hl=zh-CN&user=c3w343cAAAAJ&citation_for_view=c3w343cAAAAJ:D03iK_w7-QYC"
+  doi: "10.1038/s41566-026-01979-z"
+  url: "https://doi.org/10.1038/s41566-026-01979-z"
 - id: p2026-2
   title: "Theoretical prediction of semiconductors by data driven light-element substitution in topological materials"
   authors: "Y Zhou, X Zhao, K Zhou, Y Fu, X Wang, Y Li, M Jian, X He, DJ Singh, ..."
-  venue: "Science Bulletin"
+  venue: "Science Bulletin 71 (14), 3631–3641"
   year: 2026
   type: journal
-  url: "https://scholar.google.com.hk/citations?view_op=view_citation&hl=zh-CN&user=c3w343cAAAAJ&citation_for_view=c3w343cAAAAJ:pyW8ca7W8N0C"
+  doi: "10.1016/j.scib.2026.05.072"
+  url: "https://doi.org/10.1016/j.scib.2026.05.072"
 - id: p2025-3
   title: "Role of self-assembled molecules in halide perovskite optoelectronics: an atomic-scale perspective"
   authors: "X Wang, X Wang, X Wang, M Li, H Li, Y Fu, L Zhang"

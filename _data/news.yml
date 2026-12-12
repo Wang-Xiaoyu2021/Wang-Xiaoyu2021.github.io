@@ -1,5 +1,74 @@
 # 新闻动态数据（按 date 降序展示）
-# 来源：吉林大学新闻中心 / 合作团队公开报道（url 为原文链接）
+# 来源：期刊论文、吉林大学新闻中心及合作团队公开报道（url 为原文链接）
+- date: 2026-11-26
+  tag_zh: 论文
+  tag_en: Paper
+  title_zh: "Advanced Materials | 钙钛矿／有机异质接触中的双通道电荷提取"
+  title_en: "Advanced Materials | Two charge extraction pathways at perovskite/organic contacts"
+  content_zh: >
+    合作团队结合超快光谱与电子结构计算，发现有机传输层中的杂原子与钙钛矿表面 Pb²⁺ 配位可形成杂化界面态。
+    该界面态在传统价带通道之外提供快速的空穴提取路径，有助于在较大能级偏移下实现电荷提取。
+    小组成员周岩松为共同第一作者。
+  content_en: >
+    Using ultrafast spectroscopy and electronic-structure calculations, the collaborators identified
+    a hybrid interface state formed when heteroatoms in organic transport layers coordinate to surface Pb²⁺.
+    This state gives holes a second, fast extraction pathway even across large energy-level offsets.
+    Group member Yansong Zhou is a co-first author.
+  url: https://doi.org/10.1002/adma.75888
+
+- date: 2026-11-11
+  tag_zh: 论文
+  tag_en: Paper
+  title_zh: "Nature Electronics | 高极性分子锚定提升锡基钙钛矿晶体管运行稳定性"
+  title_en: "Nature Electronics | High-polarity molecular anchors stabilize tin perovskite transistors"
+  content_zh: >
+    张立军教授团队与合作者通过高通量筛选寻找分子极性高、尺寸适宜的含氟铵盐添加剂，
+    利用分子与离子间的相互作用抑制电场驱动的离子迁移。采用 4-三氟甲基苯乙铵添加剂的
+    晶体管场效应迁移率达到 41.3 cm² V⁻¹ s⁻¹，完成 9,000 次开关循环后仍保持稳定。
+    王啸宇为论文共同作者。
+  content_en: >
+    Prof. Lijun Zhang’s team and collaborators screened fluorinated ammonium additives for strong
+    molecular polarity and suitable size to suppress field-driven ion migration. Transistors with
+    4-(trifluoromethyl)-phenethylammonium reached a field-effect mobility of 41.3 cm² V⁻¹ s⁻¹ and
+    remained stable over 9,000 switching cycles. Xiaoyu Wang is a co-author.
+  url: https://doi.org/10.1038/s41928-026-01732-y
+
+- date: 2026-09-11
+  tag_zh: 论文
+  tag_en: Paper
+  title_zh: "Advanced Materials | 氟化哌啶表面终止提高钙钛矿／晶硅叠层电池稳定性"
+  title_en: "Advanced Materials | Fluorinated piperidines stabilize perovskite/silicon tandems"
+  content_zh: >
+    合作团队利用氟化哌啶配体对宽带隙钙钛矿进行表面终止，提高卤素缺陷形成能，
+    抑制离子迁移和相分离。钙钛矿／晶硅叠层电池的认证效率达到 33.03%，
+    最大功率点跟踪 800 小时后保留 97% 的初始效率。王啸宇为论文共同作者。
+  content_en: >
+    The collaborators used fluorinated piperidine ligands to terminate wide-bandgap perovskite
+    surfaces. The treatment increased halide defect formation energies and suppressed ion migration
+    and phase segregation. The perovskite/silicon tandem achieved 33.03% certified efficiency and
+    retained 97% of its initial efficiency after 800 hours of maximum-power-point tracking.
+    Xiaoyu Wang is a co-author.
+  url: https://doi.org/10.1002/adma.74998
+
+- date: 2026-09-05
+  tag_zh: 论文
+  tag_en: Paper
+  title_zh: "Advanced Materials | 芳香杂环配体调控钙钛矿光伏界面的缺陷与物相"
+  title_en: "Advanced Materials | Aromatic heterocycle ligands tune perovskite solar cell interfaces"
+  content_zh: >
+    合作团队利用大语言模型挖掘钙钛矿配体研究文献，并对比噻唑与噻吩配体。
+    噻唑配体表现出更强的缺陷钝化作用，噻吩配体则诱导二维钙钛矿相形成。
+    采用噻唑配体的反式电池认证效率为 26.43%，在连续光照下进行最大功率点跟踪
+    1,000 小时后保留 96.4% 的初始性能。王啸宇为论文共同作者。
+  content_en: >
+    The collaborators used a large language model to mine the literature on perovskite ligands, then
+    compared thiazole and thiophene ligands. The thiazole ligand more effectively passivated defects,
+    while the thiophene ligand promoted formation of a two-dimensional perovskite phase. Inverted
+    cells with the thiazole ligand reached 26.43% certified efficiency and retained 96.4% of their
+    initial performance after 1,000 hours of maximum-power-point tracking under continuous light.
+    Xiaoyu Wang is a co-author.
+  url: https://doi.org/10.1002/adma.74912
+
 - date: 2026-07-30
   tag_zh: 论文
   tag_en: Paper
@@ -25,7 +94,7 @@
     maximum-power-point tracking. Xiaoyu Wang (Jilin University) is a co-author of the paper.
   url: https://gift.sjtu.edu.cn/news/1159
 
-- date: 2026-07-01
+- date: 2026-07-30
   tag_zh: 论文
   tag_en: Paper
   title_zh: "Science Bulletin | 数据驱动轻元素替换实现拓扑材料向半导体的理论预测（封面故事）"

@@ -19,19 +19,19 @@ permalink: /about/
 
     <div class="stats-row">
       <div class="stat-card">
-        <div class="stat-num"><span>23</span></div>
-        <div class="stat-label">发表论文</div>
+        <div class="stat-num"><span>{{ site.data.publications | size }}</span></div>
+        <div class="stat-label">本站收录论文</div>
       </div>
       <div class="stat-card">
-        <div class="stat-num"><span>2574</span>+</div>
-        <div class="stat-label">总被引</div>
+        <div class="stat-num"><span>2871</span></div>
+        <div class="stat-label" title="Google Scholar · 2026-12-12">总被引</div>
       </div>
       <div class="stat-card">
         <div class="stat-num"><span>14</span></div>
-        <div class="stat-label">h 指数</div>
+        <div class="stat-label" title="Google Scholar · 2026-12-12">h 指数</div>
       </div>
       <div class="stat-card">
-        <div class="stat-num"><span>6</span></div>
+        <div class="stat-num"><span>7</span></div>
         <div class="stat-label">Nature 家族 &amp; Science 论文</div>
       </div>
     </div>

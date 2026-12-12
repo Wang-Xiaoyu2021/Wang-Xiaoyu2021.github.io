@@ -47,25 +47,8 @@ layout: default
       <a class="section-more" href="{% if lang == 'en' %}/en/projects/{% else %}/projects/{% endif %}">{{ ui.home.btn_view_all }} →</a>
     </div>
     <div class="project-grid">
-      {% for p in site.data.projects %}
-      <article class="project-card">
-        <div class="project-card-top">
-          <div class="project-icon">
-            {% include icon.html name=p.icon %}
-          </div>
-          <span class="project-status">{% if lang == 'en' %}{{ p.status_en }}{% else %}{{ p.status_zh }}{% endif %}</span>
-        </div>
-        <h3 class="project-title">{% if lang == 'en' %}{{ p.title_en }}{% else %}{{ p.title_zh }}{% endif %}</h3>
-        <p class="project-desc">{% if lang == 'en' %}{{ p.desc_en }}{% else %}{{ p.desc_zh }}{% endif %}</p>
-        <div class="project-tags">
-          {% if lang == 'en' %}
-            {% for t in p.tags_en %}<span class="tag">{{ t }}</span>{% endfor %}
-          {% else %}
-            {% for t in p.tags %}<span class="tag">{{ t }}</span>{% endfor %}
-          {% endif %}
-        </div>
-        {% include project-papers.html papers=p.papers lang=lang %}
-      </article>
+      {% for p in site.data.projects limit: 4 %}
+      {% include project-card.html project=p lang=lang %}
       {% endfor %}
     </div>
   </div>
@@ -81,7 +64,7 @@ layout: default
     {% assign current_members = site.data.members | where: "status", "current" %}
     <div class="team-strip">
       {% for m in current_members limit: 6 %}
-      <a class="team-chip" href="{% if lang == 'en' %}/en/members/{% else %}/members/{% endif %}">
+      <a class="team-chip" href="{% if lang == 'en' %}/en{% endif %}{{ m.profile | default: '/members/' }}">
         <img src="{{ m.photo | relative_url }}" alt="{% if lang == 'en' %}{{ m.name_en }}{% else %}{{ m.name }}{% endif %}">
         <span class="team-chip-name">{% if lang == 'en' %}{{ m.name_en }}{% else %}{{ m.name }}{% endif %}</span>
         <span class="team-chip-role">{% if lang == 'en' %}{{ m.role_en }}{% else %}{{ m.role_zh }}{% endif %}</span>

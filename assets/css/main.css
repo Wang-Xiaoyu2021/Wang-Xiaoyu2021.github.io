@@ -812,3 +812,30 @@ p { margin: 0 0 1em; }
   .footer-bottom { flex-direction: column; }
   .footer-credit { text-align: left; }
 }
+
+/* ---------- Academic profile ---------- */
+.profile-intro {
+  display: grid;
+  grid-template-columns: 176px minmax(0, 1fr);
+  align-items: center;
+  gap: 28px;
+}
+.profile-photo {
+  width: 176px;
+  height: 224px;
+  object-fit: cover;
+  object-position: center 30%;
+  border-radius: var(--radius-md);
+}
+.profile-works {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+.profile-work-links,
+.project-resource { margin-top: 14px; }
+@media (max-width: 640px) {
+  .profile-intro,
+  .profile-works { grid-template-columns: minmax(0, 1fr); }
+  .profile-intro { gap: 20px; }
+}

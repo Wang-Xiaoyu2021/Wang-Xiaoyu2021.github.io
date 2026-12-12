@@ -50,20 +50,22 @@
   url: "https://doi.org/10.1016/j.scib.2026.05.072"
 - id: p2025-3
   title: "Role of self-assembled molecules in halide perovskite optoelectronics: an atomic-scale perspective"
-  authors: "X Wang, X Wang, X Wang, M Li, H Li, Y Fu, L Zhang"
+  authors: "Xiaoyu Wang, Xue Wang, Xinjiang Wang, Muchen Li, Hanming Li, Yuhao Fu, Lijun Zhang"
   venue: "National Science Review 12 (5), nwaf150"
   year: 2025
   type: journal
   citations: 18
-  url: "https://scholar.google.com.hk/citations?view_op=view_citation&hl=zh-CN&user=c3w343cAAAAJ&citation_for_view=c3w343cAAAAJ:a0OBvERweLwC"
+  doi: "10.1093/nsr/nwaf150"
+  url: "https://doi.org/10.1093/nsr/nwaf150"
 - id: p2025-2
   title: "SolarDesign: An online photovoltaic device simulation and design platform"
-  authors: "WEI Sha, X Wang, W Chen, Y Fu, L Zhang, L Tian, M Lin, S Jiao, T Xu, ..."
+  authors: "Wei E. I. Sha, Xiaoyu Wang, Wenchao Chen, Yuhao Fu, Lijun Zhang, Liang Tian, Minshen Lin, Shudi Jiao, Ting Xu, Tiange Sun, Dongxue Liu"
   venue: "Chinese Physics B 34 (1), 018801"
   year: 2025
   type: journal
   citations: 9
-  url: "https://scholar.google.com.hk/citations?view_op=view_citation&hl=zh-CN&user=c3w343cAAAAJ&citation_for_view=c3w343cAAAAJ:cFHS6HbyZ2cC"
+  doi: "10.1088/1674-1056/ad9017"
+  url: "https://doi.org/10.1088/1674-1056/ad9017"
 - id: p2024-6
   title: "Homogenized contact in all-perovskite tandems using tailored 2D perovskite"
   authors: "Y Wang, R Lin, C Liu, X Wang, C Chosy, Y Haruta, AD Bui, M Li, H Sun, ..."
@@ -71,7 +73,8 @@
   year: 2024
   type: journal
   citations: 227
-  url: "https://scholar.google.com.hk/citations?view_op=view_citation&hl=zh-CN&user=c3w343cAAAAJ&citation_for_view=c3w343cAAAAJ:yD5IFk8b50cC"
+  doi: "10.1038/s41586-024-08158-6"
+  url: "https://doi.org/10.1038/s41586-024-08158-6"
 - id: p2024-5
   title: "Elastic and Thermoelectric Properties of Vacancy Ordered Double Perovskites A2BX6: A DFT Study"
   authors: "M Faizan, G Zhao, T Zhang, X Wang, X He, L Zhang"
@@ -95,7 +98,8 @@
   year: 2024
   type: journal
   citations: 7
-  url: "https://scholar.google.com.hk/citations?view_op=view_citation&hl=zh-CN&user=c3w343cAAAAJ&citation_for_view=c3w343cAAAAJ:u_35RYKgDlwC"
+  doi: "10.1088/1674-1056/ad711f"
+  url: "https://doi.org/10.1088/1674-1056/ad711f"
 - id: p2024-2
   title: "Influence of Local Cation Order on Electronic Structure and Optical Properties of Cation-Disordered Semiconductor AgBiS2"
   authors: "X Wang, M Faizan, Y Fu, K Zhou, Y Zhang, X He, DJ Singh, L Zhang"
@@ -103,7 +107,8 @@
   year: 2024
   type: journal
   citations: 6
-  url: "https://scholar.google.com.hk/citations?view_op=view_citation&hl=zh-CN&user=c3w343cAAAAJ&citation_for_view=c3w343cAAAAJ:fPk4N6BV_jEC"
+  doi: "10.1088/0256-307X/41/10/106101"
+  url: "https://doi.org/10.1088/0256-307X/41/10/106101"
 - id: p2024-1
   title: "Layer Stacking-Induced Transition to a Kane-Band Semiconductor in Sb2Te3"
   authors: "D Zhao, X Wang, X Wang, X Wang, X He, Y Fu, DJ Singh, L Zhang"
@@ -119,7 +124,8 @@
   year: 2023
   type: journal
   citations: 1081
-  url: "https://scholar.google.com.hk/citations?view_op=view_citation&hl=zh-CN&user=c3w343cAAAAJ&citation_for_view=c3w343cAAAAJ:eQOLeE2rZwMC"
+  doi: "10.1126/science.adg3755"
+  url: "https://doi.org/10.1126/science.adg3755"
 - id: p2023-5
   title: "Oxidation-resistant all-perovskite tandem solar cells in substrate configuration"
   authors: "Y Wang, R Lin, X Wang, C Liu, Y Ahmed, Z Huang, Z Zhang, H Li, ..."
@@ -127,7 +133,8 @@
   year: 2023
   type: journal
   citations: 115
-  url: "https://scholar.google.com.hk/citations?view_op=view_citation&hl=zh-CN&user=c3w343cAAAAJ&citation_for_view=c3w343cAAAAJ:W7OEmFMy1HYC"
+  doi: "10.1038/s41467-023-37492-y"
+  url: "https://doi.org/10.1038/s41467-023-37492-y"
 - id: p2023-4
   title: "Immobilizing surface halide in perovskite solar cells via calix[4]pyrrole"
   authors: "H Guo, X Wang, C Li, H Hu, H Zhang, L Zhang, WH Zhu, Y Wu"
@@ -158,7 +165,8 @@
   venue: "Chinese Science Bulletin 68 (17), 2221-2238"
   year: 2023
   type: journal
-  url: "https://scholar.google.com.hk/citations?view_op=view_citation&hl=zh-CN&user=c3w343cAAAAJ&citation_for_view=c3w343cAAAAJ:LkGwnXOMwfcC"
+  doi: "10.1360/TB-2022-1217"
+  url: "https://doi.org/10.1360/TB-2022-1217"
 - id: p2022-3
   title: "Flexible all-perovskite tandem solar cells approaching 25% efficiency with molecule-bridged hole-selective contact"
   authors: "L Li, Y Wang, X Wang, R Lin, X Luo, Z Liu, K Zhou, S Xiong, Q Bao, ..."
@@ -166,7 +174,8 @@
   year: 2022
   type: journal
   citations: 579
-  url: "https://scholar.google.com.hk/citations?view_op=view_citation&hl=zh-CN&user=c3w343cAAAAJ&citation_for_view=c3w343cAAAAJ:WF5omc3nYNoC"
+  doi: "10.1038/s41560-022-01045-2"
+  url: "https://doi.org/10.1038/s41560-022-01045-2"
 - id: p2022-2
   title: "Global instability index as a crystallographic stability descriptor of halide and chalcogenide perovskites"
   authors: "W Feng, R Zhao, X Wang, B Xing, Y Zhang, X He, L Zhang"
@@ -182,7 +191,8 @@
   year: 2021
   type: journal
   citations: 85
-  url: "https://scholar.google.com.hk/citations?view_op=view_citation&hl=zh-CN&user=c3w343cAAAAJ&citation_for_view=c3w343cAAAAJ:qjMakFHDy7sC"
+  doi: "10.1016/j.scib.2021.06.011"
+  url: "https://doi.org/10.1016/j.scib.2021.06.011"
 - id: p2021-5
   title: "Molecular engineering towards efficient white-light-emitting perovskite"
   authors: "M Zhang, L Zhao, J Xie, Q Zhang, X Wang, N Yaqoob, Z Yin, P Kaghazchi, ..."
@@ -190,7 +200,8 @@
   year: 2021
   type: journal
   citations: 74
-  url: "https://scholar.google.com.hk/citations?view_op=view_citation&hl=zh-CN&user=c3w343cAAAAJ&citation_for_view=c3w343cAAAAJ:IjCSPb-OGe4C"
+  doi: "10.1038/s41467-021-25132-2"
+  url: "https://doi.org/10.1038/s41467-021-25132-2"
 - id: p2021-4
   title: "Stable cesium-rich formamidinium/cesium pure-iodide perovskites for efficient photovoltaics"
   authors: "X Wang, Y Chen, T Zhang, X Wang, Y Wang, M Kan, Y Miao, H Chen, ..."
@@ -218,8 +229,9 @@
 - id: p2020-1
   title: "Halide homogenization for high-performance blue perovskite electroluminescence"
   authors: "L Cheng, C Yi, Y Tong, L Zhu, G Kusch, X Wang, X Wang, T Jiang, ..."
-  venue: "Research 2020"
+  venue: "Research 2020, 9017871"
   year: 2020
   type: journal
   citations: 85
-  url: "https://scholar.google.com.hk/citations?view_op=view_citation&hl=zh-CN&user=c3w343cAAAAJ&citation_for_view=c3w343cAAAAJ:zYLM7Y9cAGgC"
+  doi: "10.34133/2020/9017871"
+  url: "https://doi.org/10.34133/2020/9017871"

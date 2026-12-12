@@ -13,8 +13,8 @@ permalink: /en/about/
       <h2 class="section-title">Who We Are</h2>
     </div>
     <div class="prose">
-      <p>ADIWANG Team is a research subgroup of Prof. Lijun Zhang's group at Jilin University, led by Dr. Xiaoyu Wang. In an era when <strong>AI is reshaping the materials R&amp;D paradigm</strong>, we combine first-principles calculations with machine learning under a <strong>"data + physics + AI"</strong> philosophy to design and optimize optoelectronic semiconductors — from electronic structure and defect/interface engineering to device simulation and the in-house JAMIP materials-informatics platform. Our results appear in leading journals such as Science, Nature and Nature Energy.</p>
-      <p>As group leader, Dr. Xiaoyu Wang completed his studies at Jilin University (Top 5%) under Prof. Lijun Zhang and is a <strong>co-first author of papers in Science (2023) and Nature (2024)</strong>, with deep involvement in the JAMIP platform. Members gain solid skills in computation and AI, plus first-hand experience in research topic selection, scientific writing and international collaboration. We welcome postdocs, PhD and master students passionate about computational and optoelectronic materials — join us to seize the opportunities of the AI era.</p>
+      <p>ADIWANG Team is a computational materials subgroup within Prof. Lijun Zhang’s group at Jilin University, led by <a href="/en/xiaoyu-wang/">Dr. Xiaoyu Wang</a>. We study electronic structure, defects and interfaces in halide perovskites and other optoelectronic semiconductors, working with experimental collaborators to test materials and device designs.</p>
+      <p>Our work spans first-principles calculations, machine learning for materials screening and photovoltaic device modeling. Examples include two-dimensional perovskite interlayers for tandem contacts, defect passivation by self-assembled molecules and high-throughput searches for new semiconductor candidates. <a href="/en/projects/">Explore research projects and platforms</a>.</p>
     </div>
 
     <div class="stats-row">
@@ -37,8 +37,6 @@ permalink: /en/about/
     </div>
   </div>
 </div>
-
-{% include cv.html lang=page.lang %}
 
 <div class="section">
   <div class="container">

@@ -16,6 +16,12 @@
     <p class="member-interests">{% if lang == 'en' %}{{ m.interests_en }}{% else %}{{ m.interests_zh }}{% endif %}</p>
     {% endif %}
     <div class="member-links">
+      {% if m.profile %}
+      <a class="member-link" href="{% if lang == 'en' %}/en{% endif %}{{ m.profile }}">{% include icon.html name='link' %}<span>{{ ui.members.btn_homepage }}</span></a>
+      {% endif %}
+      {% if m.orcid %}
+      <a class="member-link" href="{{ m.orcid }}" target="_blank" rel="noopener">ORCID</a>
+      {% endif %}
       {% if m.email %}
       <a class="member-link" href="mailto:{{ m.email }}" title="{{ ui.members.btn_email }}">{% include icon.html name='mail' %}<span>{{ ui.members.btn_email }}</span></a>
       {% endif %}
@@ -26,5 +32,6 @@
       <a class="member-link" href="{{ m.homepage }}" target="_blank" rel="noopener" title="{{ ui.members.btn_homepage }}">{% include icon.html name='link' %}<span>{{ ui.members.btn_homepage }}</span></a>
       {% endif %}
     </div>
+    {% include project-papers.html papers=m.papers lang=lang %}
   </div>
 </div>

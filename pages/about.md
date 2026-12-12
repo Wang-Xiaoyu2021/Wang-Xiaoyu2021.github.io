@@ -13,8 +13,8 @@ permalink: /about/
       <h2 class="section-title">课题组简介</h2>
     </div>
     <div class="prose">
-      <p>ADIWANG Team 隶属于吉林大学张立军教授团队，由王啸宇博士担任小组组长。身处<strong>人工智能重塑材料研发范式</strong>的时代，我们以 <strong>“数据 + 物理 + AI”</strong> 驱动的智能设计为核心，将第一性原理计算与机器学习深度融合，面向钙钛矿等新型半导体光电材料开展电子结构、缺陷钝化与界面工程、器件模拟与材料信息学平台（JAMIP）研究，成果发表于 Science、Nature、Nature Energy 等国际权威期刊。</p>
-      <p>作为带头人，王啸宇博士在吉林大学完成本科（专业前 5%）至博士学业（师从张立军教授），是 <strong>Science（2023）与 Nature（2024）共同第一作者</strong>，并深度参与 JAMIP 平台研发。在这里，你将系统掌握计算与 AI 方法，获得科研选题、论文写作与国际合作的一手经验，少走弯路。我们长期招募博士后、博士与硕士，欢迎有志于计算材料与光电材料创新的你加入，共迎 AI 时代的机遇与挑战。</p>
+      <p>ADIWANG Team 是吉林大学张立军教授团队下属的计算材料研究小组，由<a href="/xiaoyu-wang/">王啸宇博士</a>担任小组组长。我们研究卤化物钙钛矿和其他光电半导体，从电子结构、缺陷和界面出发解释材料与器件性能，并与实验团队共同验证设计方案。</p>
+      <p>小组将第一性原理计算、面向材料筛选的机器学习和光伏器件模拟用于不同尺度的研究。典型工作包括用二维钙钛矿插层调控叠层电池的接触界面、解析自组装分子的钝化作用，以及通过高通量计算预测新的半导体候选。<a href="/projects/">查看研究项目与平台</a>。</p>
     </div>
 
     <div class="stats-row">
@@ -37,8 +37,6 @@ permalink: /about/
     </div>
   </div>
 </div>
-
-{% include cv.html lang=page.lang %}
 
 <div class="section">
   <div class="container">

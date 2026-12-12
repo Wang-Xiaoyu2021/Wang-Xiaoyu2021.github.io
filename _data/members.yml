@@ -9,7 +9,8 @@
   role_en: Group Leader
   email: wangxy.jlu@gmail.com
   photo: /assets/images/members/wangxiaoyu.jpg
-  homepage: ""
+  profile: /xiaoyu-wang/
+  orcid: https://orcid.org/0000-0003-1419-1904
   scholar: "https://scholar.google.com.hk/citations?user=c3w343cAAAAJ&hl=zh-CN"
   interests_zh: 第一性原理计算、光电半导体材料、钙钛矿太阳能电池、材料信息学
   interests_en: First-principles calculations, optoelectronic semiconductor materials, perovskite solar cells, materials informatics
@@ -21,6 +22,7 @@
   role_zh: 博士研究生
   role_en: PhD Student
   photo: /assets/images/members/zhouyansong.jpg
+  papers: [p2026-2, p2026-5]
   status: current
   interests_zh: 人工智能辅助的拓扑电子结构材料研发，结合机器学习与第一性原理，实现拓扑材料的高通量筛选与电子结构预测
   interests_en: AI-assisted development of topological electronic-structure materials, combining machine learning with first-principles methods for high-throughput screening and electronic-structure prediction
@@ -111,6 +113,7 @@
   role_zh: 博士后（往届成员）
   role_en: Former Postdoctoral Fellow
   photo: /assets/images/members/muhammad-faizan.jpg
+  papers: [p2024-2, p2024-3]
   status: alumni
   interests_zh: 基于第一性原理的半导体材料设计
   interests_en: First-principles-based design of semiconductor materials

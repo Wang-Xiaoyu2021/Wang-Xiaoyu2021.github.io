@@ -1,0 +1,46 @@
+{% assign lang = page.lang %}
+{% assign leader = site.data.members | where: 'role', 'leader' | first %}
+{% assign profile = site.data.profile %}
+
+{% include page-hero.html title=page.title subtitle=page.description %}
+
+<section class="section section-alt">
+  <div class="container profile-intro">
+    <img class="profile-photo" src="{{ leader.photo | relative_url }}" alt="{{ page.title }}" width="176" height="224">
+    <div class="prose">
+      <p>{% if lang == 'en' %}{{ profile.intro_en }}{% else %}{{ profile.intro_zh }}{% endif %}</p>
+      <div class="member-links">
+        <a class="member-link" href="{{ leader.orcid }}" target="_blank" rel="noopener">ORCID</a>
+        <a class="member-link" href="{{ leader.scholar }}" target="_blank" rel="noopener">Google Scholar</a>
+        <a class="member-link" href="mailto:{{ leader.email }}">{% if lang == 'en' %}Email{% else %}邮件联系{% endif %}</a>
+        <a class="member-link" href="{% if lang == 'en' %}/en/members/{% else %}/members/{% endif %}">{% if lang == 'en' %}Team members{% else %}团队成员{% endif %}</a>
+        <a class="member-link" href="{% if lang == 'en' %}/en/projects/{% else %}/projects/{% endif %}">{% if lang == 'en' %}Research &amp; software{% else %}研究与软件{% endif %}</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head">
+      <h2 class="section-title">{% if lang == 'en' %}Selected Research{% else %}代表性研究{% endif %}</h2>
+    </div>
+    <div class="profile-works">
+      {% for work in profile.works %}
+      {% assign paper = site.data.publications | where: 'id', work.paper | first %}
+      <article class="direction-card">
+        <h3>{% if lang == 'en' %}{{ work.title_en }}{% else %}{{ work.title_zh }}{% endif %}</h3>
+        <p>{% if lang == 'en' %}{{ work.desc_en }}{% else %}{{ work.desc_zh }}{% endif %}</p>
+        <div class="member-links profile-work-links">
+          <a class="member-link" href="{{ paper.url }}" target="_blank" rel="noopener">{{ paper.venue }}</a>
+          {% if work.source_url %}
+          <a class="member-link" href="{{ work.source_url }}" target="_blank" rel="noopener">{% if lang == 'en' %}{{ work.source_en }}{% else %}{{ work.source_zh }}{% endif %}</a>
+          {% endif %}
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+{% include cv.html lang=lang %}

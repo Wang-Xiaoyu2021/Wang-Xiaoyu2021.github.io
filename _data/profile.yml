@@ -1,0 +1,29 @@
+intro_zh: 王啸宇博士是 ADIWANG Team 小组组长。他的研究聚焦卤化物钙钛矿与光电半导体，利用第一性原理计算解释分子修饰对缺陷、界面能级和载流子输运的影响，并参与高通量材料信息学与光伏器件仿真平台的研发。
+intro_en: Xiaoyu Wang leads ADIWANG Team. He uses first-principles calculations to study how molecular modifiers affect defects, interfacial energy levels and charge transport in halide perovskites and other optoelectronic semiconductors. He also contributes to high-throughput materials informatics and photovoltaic device simulation platforms.
+works:
+  - paper: p2023-6
+    title_zh: 反式钙钛矿电池的埋底界面缺陷
+    title_en: Buried-interface defects in inverted perovskite cells
+    desc_zh: 与合作者研究双亲性小分子空穴传输材料如何钝化埋底界面缺陷并改善电荷提取。王啸宇为共同第一作者。
+    desc_en: The study examined how an amphiphilic molecular hole-transport material passivates buried-interface defects and improves charge extraction. Xiaoyu Wang is a co-first author.
+    source_url: https://dmse.jlu.edu.cn/info/1024/2803.htm
+    source_zh: 吉林大学报道
+    source_en: Jilin University report
+  - paper: p2024-6
+    title_zh: 全钙钛矿叠层电池的电子传输接触
+    title_en: Electron-transport contacts in all-perovskite tandems
+    desc_zh: 通过第一性原理计算研究定制二维钙钛矿插层对界面能级与电子态的调控。合作器件在 1.05 cm² 面积下获得 28.2% 认证效率。王啸宇为共同第一作者。
+    desc_en: First-principles calculations examined how a tailored two-dimensional perovskite interlayer changes interfacial energy alignment and electronic states. The 1.05 cm² tandem reached a certified efficiency of 28.2%. Xiaoyu Wang is a co-first author.
+    source_url: https://news.jlu.edu.cn/info/1306/58719.htm
+    source_zh: 吉林大学报道
+    source_en: Jilin University report
+  - paper: p2025-3
+    title_zh: 自组装分子在钙钛矿光电器件中的作用
+    title_en: Self-assembled molecules in perovskite optoelectronics
+    desc_zh: 从原子尺度综述分子锚定、界面偶极、缺陷钝化与载流子传输，讨论分子性质与器件功能之间的联系。王啸宇为第一作者。
+    desc_en: This review examines molecular anchoring, interfacial dipoles, defect passivation and charge transport from an atomic-scale perspective. Xiaoyu Wang is the first author.
+  - paper: p2024-2
+    title_zh: 阳离子局域有序与 AgBiS₂ 的光电性质
+    title_en: Local cation order and optoelectronic properties in AgBiS₂
+    desc_zh: 比较 Ag／Bi 阳离子的不同局域排布对电子结构和光学性质的影响。王啸宇为第一作者。
+    desc_en: The study compares how different local arrangements of Ag and Bi cations affect the electronic structure and optical properties. Xiaoyu Wang is the first author.

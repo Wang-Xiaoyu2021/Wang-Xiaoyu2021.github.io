@@ -1,0 +1,22 @@
+{% assign project = include.project %}
+{% assign card_lang = include.lang %}
+<article class="project-card">
+  <div class="project-card-top">
+    <div class="project-icon">{% include icon.html name=project.icon %}</div>
+    <span class="project-status">{% if card_lang == 'en' %}{{ project.status_en }}{% else %}{{ project.status_zh }}{% endif %}</span>
+  </div>
+  <h3 class="project-title">{% if card_lang == 'en' %}{{ project.title_en }}{% else %}{{ project.title_zh }}{% endif %}</h3>
+  <p class="project-desc">{% if card_lang == 'en' %}{{ project.desc_en }}{% else %}{{ project.desc_zh }}{% endif %}</p>
+  <div class="project-tags">
+    {% if card_lang == 'en' %}{% assign tags = project.tags_en %}{% else %}{% assign tags = project.tags %}{% endif %}
+    {% for tag in tags %}<span class="tag">{{ tag }}</span>{% endfor %}
+  </div>
+  {% if project.resource_url %}
+  <div class="member-links project-resource">
+    <a class="member-link" href="{{ project.resource_url }}" target="_blank" rel="noopener">
+      {% include icon.html name='link' %}{% if card_lang == 'en' %}{{ project.resource_en }}{% else %}{{ project.resource_zh }}{% endif %}
+    </a>
+  </div>
+  {% endif %}
+  {% include project-papers.html papers=project.papers lang=card_lang %}
+</article>
